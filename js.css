@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #0f172a, #020617);
+  color: white;
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(90deg,#2563eb,#7c3aed);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* MAIN */
+
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: 40px auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 15px;
+  padding: 20px;
+
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  top: 0;
+  left: 0;
+  background: linear-gradient(90deg,#22c55e,#3b82f6,#a855f7);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 25px rgba(59,130,246,0.6);
+}
+
+/* CARD CONTENT */
+
+.card h2 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  color: #38bdf8;
+}
+
+.card ul {
+ padding-left: 10px;
+}
+
+.card ul li {
+  padding: 5px 0;
+  font-size: 0.95rem;
+  color: #cbd5f5;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #020617;
+  border-top: 1px solid #1e293b;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
